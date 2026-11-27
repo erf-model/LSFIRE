@@ -9,6 +9,16 @@
 #include <utility>
 #include <vector>
 
+/**
+ * Version of the interface used by the ERF fire-engine adapter (erf-model/LSFIRE,
+ * FireEngine/ERF_FireELMFIRE.*): this header and Core/FireHierarchy.H (the adapter
+ * derives from FireHierarchy). Increase it when a change there needs the adapter
+ * changed (a renamed or removed method, Config field or virtual function, or a
+ * changed meaning). Additions with defaults that keep the old behaviour do not
+ * change it. The adapter stops at compile time on a version it was not written for.
+ */
+#define LSFIRE_API_VERSION 1
+
 // Forward declaration to avoid exposing internal ElmfireEngine class
 namespace amrex {
     class MultiFab;

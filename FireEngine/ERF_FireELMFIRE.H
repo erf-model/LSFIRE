@@ -7,6 +7,14 @@
 #include <AMReX_iMultiFab.H>
 #include <AMReX_Geometry.H>
 #include <ELMFIRE_API.H>
+
+// The LSFIRE interface this adapter is written for (LSFIRE_API_VERSION in
+// LSFIRE/include/ELMFIRE_API.H). A different version means a copied LSFIRE core
+// whose ELMFIRE_API.H or Core/FireHierarchy.H changed in a way the adapter must follow.
+#if !defined(LSFIRE_API_VERSION) || LSFIRE_API_VERSION != 1
+#error "FireEngine/LSFIRE has an LSFIRE_API_VERSION this adapter was not written for (expected 1)"
+#endif
+
 #include <map>
 #include <memory>
 #include <string>

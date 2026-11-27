@@ -263,7 +263,7 @@ applications to the 2025 Palisades and Cram Fires. It is under review for
 
 | Component | Origin |
 |---|---|
-| `FireEngine/LSFIRE/` | `liuye923/LSFIRE`, branch `multilevel_static`, commit `86e84af`: `include/` and `src/`, excluding the unused `NarrowBandTracker` |
+| `FireEngine/LSFIRE/` | `liuye923/LSFIRE`, branch `multilevel_static`, commit `eac6195` (`LSFIRE_API_VERSION` 1, the version `FireEngine/ERF_FireELMFIRE.H` checks): `include/` and `src/`, excluding the unused `NarrowBandTracker` |
 | Adapter and coupled cases | `liuye923/ERF-LSFIRE` [PR #6](https://github.com/liuye923/ERF-LSFIRE/pull/6), commit `9d71a51be`; build files adapted to compile the bundled core |
 | `ERF/` | `erf-model/ERF`, commit `1d14da148` from `development` |
 
